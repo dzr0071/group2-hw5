@@ -85,23 +85,30 @@ void Aaron_shoots2(bool& B_alive, bool& C_alive) {
 /* I will update and complete the rest of the test cases */ 
 void test_at_least_two_alive(void) {
 
-  cout << "Unit Testing 1: Function - at_least_two_alive()\n";
-  assert(true  == at_least_two_alive(true,  true,  true));  
-  cout << "Case 1 passed ...\n";
-  assert(true  == at_least_two_alive(false, true,  true));  
-  cout << "Case 2 passed ...\n";
-  assert(true  == at_least_two_alive(true,  false, true));  
-  cout << "Case 3 passed ...\n";
-  assert(true  == at_least_two_alive(true,  true,  false)); 
-  cout << "Case 4 passed ...\n";
-  assert(false == at_least_two_alive(false, false, true));  
-  cout << "Case 5 passed ...\n";
-  assert(false == at_least_two_alive(false, true,  false)); 
-  cout << "Case 6 passed ...\n";
-  assert(false == at_least_two_alive(true,  false, false)); 
-  cout << "Case 7 passed ...\n";
-  assert(false == at_least_two_alive(false, false, false)); 
-  cout << "Case 8 passed ...\n";
+  cout << "Case 1: Aaron alive, Bob alive, Charlie alive\n";
+  assert(true == at_least_two_alive(true, true, true));
+  cout << "Case passed ...\n";
+  cout << "Case 2: Aaron dead, Bob alive, Charlie alive\n";
+  assert(true == at_least_two_alive(false, true, true));
+  cout << "Case passed ...\n";
+  cout << "Case 3: Aaron alive, Bob dead, Charlie alive\n";
+  assert(true == at_least_two_alive(true, false, true));
+  cout << "Case passed ...\n";
+  cout << "Case 4: Aaron alive, Bob alive, Charlie dead\n";
+  assert(true == at_least_two_alive(true, true, false));
+  cout << "Case passed ...\n";
+  cout << "Case 5: Aaron dead, Bob dead, Charlie alive\n";
+  assert(false == at_least_two_alive(false, false, true));
+  cout << "Case passed ...\n";
+  cout << "Case 6: Aaron dead, Bob alive, Charlie dead\n";
+  assert(false == at_least_two_alive(false, true, false));
+  cout << "Case passed ...\n";
+  cout << "Case 7: Aaron alive, Bob dead, Charlie dead\n";
+  assert(false == at_least_two_alive(true, false, false));
+  cout << "Case passed ...\n";
+  cout << "Case 8: Aaron dead, Bob dead, Charlie dead\n";
+  assert(false == at_least_two_alive(false, false, false));
+  cout << "Case passed ...\n";
 }
 
 void test_Aaron_shoots1(void) {
