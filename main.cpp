@@ -77,8 +77,12 @@ if (aaron) {
 cout << fixed << setprecision(2);
 cout << "Aaron won " << aaron_wins << "/" << NUM_DUELS << " duels or  "
   << 100.0 * aaron_wins / NUM_DUELS << "%\n";
+  
 cout << "Bob won " << bob_wins << "/" << NUM_DUELS << " duels or "
-  << 100.0 * charlie_wins / NUM_DUELS << "%\n\n";
+  << 100.0 * bob_wins / NUM_DUELS << "%\n\n";
+
+cout << "Charlie won " << charlie_wins << "/" << NUM_DUELS << " duels or "
+  << 100.0 * charlie_wins / NUM_DUELS << %\n\n";
 
 if (strategy == 1) {
   aaron_wins1 = aaron_wins;
