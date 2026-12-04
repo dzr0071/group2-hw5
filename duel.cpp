@@ -188,24 +188,24 @@ void test_Charlie_shoots(void){
 
 void test_Aaron_shoots2(void) {
   cout << "Unit Testing 5: Function Aaron_shoots2(Bob_alive, Charlie_alive)\n";
-  bool bob
+  bool bob;
   bool charlie;
 
   cout << "Case 1: Bob alive, Charlie alive\n";
   bob = true; charlie = true;
-  Aaron_shoots1(bob, charlie);
-  assert(bob);
+  Aaron_shoots2(bob, charlie);
+  assert(bob && charlie);
   cout << "Case passed ...\n";
 
   cout << "Case 2: Bob dead, Charlie alive\n";
   bob = false; charlie = true;
-  Aaron_shoots1(bob, charlie);
+  Aaron_shoots2(bob, charlie);
   assert(!bob);
   cout << "Case passed ...\n";
 
   cout << "Case 3: Bob alive, Charlie dead\n";
   bob = true; charlie = false;
-  Aaron_shoots1(bob, charlie);
+  Aaron_shoots2(bob, charlie);
   assert(!charlie);
   cout << "Case passed ...\n";
 }
