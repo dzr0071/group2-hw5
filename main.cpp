@@ -73,4 +73,31 @@ if (aaron) {
 }
 }
 
+// Display each player's win count and %
+cout << fixed << setpricision(2);
+cout << "Aaron won " << aaron_wins << "/" << NUM_DUELS << " duels or  "
+  << 100.0 * aaron_wins / NUM_DUELS << "%\n";
+cout << "Bob won " << bob_wins << "/" << NUM_DUELS << " duels or "
+  << 100.0 * charlie_wins / NUM_DUELS << "%\n\n";
+
+if (strategy == 1) {
+  aaron_wins1 = aaron_wins;
+} else {
+  aaron_wins2 = aaron_wins;
+}
+}
+
+// Which strategy gave Aaron more wins
+if (aaron_wins2 > aaron_wins1) {
+  cout << "Strategy 2 is better than strategy 1.\n";
+} else if (aaron_wins1 > aaron_wins2) {
+  cout << "Strategy 1 is better than strategy 2.\n";
+} else {
+  cout << "Both strategies are equally successful.\n";
+}
+
+return 0;
+
+}
+
 
