@@ -13,10 +13,18 @@ void Aaron_shoots1(bool& B_alive, bool& C_alive) {
     cout << "Aaron is shooting at Charlie\n";
     if (rand() / (RAND_MAX + 1.0) < AARON_ACCURACY)
       C_alive = false;
+      cout << "Charlie is dead.\n";
+    } else {
+      cout << "Aaron misses.\n";
+    }
   } else if (B_alive) {
     cout << "Aaron is shooting at Bob\n";
     if (rand() / (RAND_MAX + 1.0) < AARON_ACCURACY)
       B_alive = false;
+      cout << "Bob is dead.\n";
+    } else {
+      cout << "Aaron misses.\n";
+    }
   }
 }
 
@@ -25,10 +33,18 @@ void Bob_shoots(bool& A_alive, bool& C_alive) {
     cout << "Bob is shooting at Charlie\n";
     if (rand() / (RAND_MAX + 1.0) < BOB_ACCURACY)
       C_alive = false;
+      cout << "Charlie is dead.\n";
+    } else {
+      cout << "Bob misses.\n";
+    }
   } else if (A_alive) {
     cout << "Bob is shooting at Aaron\n";
     if (rand() / (RAND_MAX + 1.0) < BOB_ACCURACY)
       A_alive = false;
+      cout << "Aaron is dead.\n";
+    } else {
+      cout << "Bob misses.\n";
+    }
   }
 }
 
@@ -37,26 +53,38 @@ void Charlie_shoots(bool& A_alive, bool& B_alive) {
     cout << "Charlie is shooting at Bob\n";
     if (rand() / (RAND_MAX + 1.0) < CHARLIE_ACCURACY)
       B_alive = false;
+      cout << "Bob is dead.\n";
+    } else {
+      cout << "Charlie misses.\n";
+    }
   } else if (A_alive) {
     cout << "Charlie is shooting at Aaron\n";
     if (rand() / (RAND_MAX + 1.0) < CHARLIE_ACCURACY)
       A_alive = false;
+      cout << "Aaron is dead.\n";
+    } else {
+      cout << "Charlie misses.\n";
+    }
   }
 }
 
+/* strat2 */
 void Aaron_shoots2(bool& B_alive, bool& C_alive) {
-  if (B_alive && C_alive)
+  if (B_alive && C_alive) {
     cout << "Aaron intentionally misses his first shot\n";
-  else
+    cout << "Both Bob and Charlie are alive.\n";
+  } else {
     Aaron_shoots1(B_alive, C_alive);
+  }
 }
 
 
 
 
 /*tests*/
-
+/* I will update and complete the rest of the test cases */ 
 void test_at_least_two_alive(void) {
+
   cout << "Unit Testing 1: Function - at_least_two_alive()\n";
   assert(true  == at_least_two_alive(true,  true,  true));  
   cout << "Case 1 passed ...\n";
