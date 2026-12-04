@@ -57,21 +57,40 @@ void Aaron_shoots2(bool& B_alive, bool& C_alive) {
 /*tests*/
 
 void test_at_least_two_alive(void) {
-  
+  cout << "Unit Testing 1: Function - at_least_two_alive()\n";
+  assert(true  == at_least_two_alive(true,  true,  true));  
+  cout << "Case 1 passed ...\n";
+  assert(true  == at_least_two_alive(false, true,  true));  
+  cout << "Case 2 passed ...\n";
+  assert(true  == at_least_two_alive(true,  false, true));  
+  cout << "Case 3 passed ...\n";
+  assert(true  == at_least_two_alive(true,  true,  false)); 
+  cout << "Case 4 passed ...\n";
+  assert(false == at_least_two_alive(false, false, true));  
+  cout << "Case 5 passed ...\n";
+  assert(false == at_least_two_alive(false, true,  false)); 
+  cout << "Case 6 passed ...\n";
+  assert(false == at_least_two_alive(true,  false, false)); 
+  cout << "Case 7 passed ...\n";
+  assert(false == at_least_two_alive(false, false, false)); 
+  cout << "Case 8 passed ...\n";
 }
 
 void test_Aaron_shoots1(void) {
+  cout << "Unit Testing 2: Function Aaron_shoots1(Bob_alive, Charlie_alive)\n";
   
 }
 
 void test_Bob_shoots(void) {
+  cout << "Unit Testing 3: Function Bob_shoots(Aaron_alive, Charlie_alive)\n";
   
 }
 
 void test_Charlie_shoots(void){
-  
+  cout << "Unit Testing 4: Function Charlie_shoots(Aaron_alive, Bob_alive)\n";
 }
 
 void test_Aaron_shoots2(void) {
+  cout << "Unit Testing 5: Function Aaron_shoots2(Bob_alive, Charlie_alive)\n";
   
 }
