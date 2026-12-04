@@ -1,7 +1,7 @@
 #include <iostream>
 #include <stdlib.h>
 #include <ctime>
-#include <tiomanip>
+#include <iomanip>
 #inlude "duel.h"
 using namespace std;
 
