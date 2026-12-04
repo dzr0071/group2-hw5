@@ -13,7 +13,7 @@ bool at_least_two_alive(bool A_alive, bool B_alive, bool C_alive) {
 
 void Aaron_shoots1(bool& B_alive, bool& C_alive) {
   if (C_alive) {
-    cout << "Aaron is shooting at Charlie\n";
+    if (show_shots) cout << "Aaron is shooting at Charlie\n";
     if (rand() / (RAND_MAX + 1.0) < AARON_ACCURACY) {
       C_alive = false;
       if (show_shots) cout << "Charlie is dead.\n";
