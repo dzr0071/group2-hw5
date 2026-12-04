@@ -78,7 +78,26 @@ void test_at_least_two_alive(void) {
 
 void test_Aaron_shoots1(void) {
   cout << "Unit Testing 2: Function Aaron_shoots1(Bob_alive, Charlie_alive)\n";
+  bool bob; 
+  bool charlie;
   
+  bob = true;  
+  charlie = true;
+  Aaron_shoots1(bob, charlie);
+  assert(bob);
+  cout << "Case 1 passed ...\n";
+  
+  bob = false; 
+  charlie = true;
+  Aaron_shoots1(bob, charlie);
+  assert(!bob);
+  cout << "Case 2 passed ...\n";
+  
+  bob = true;
+  charlie = false; 
+  Aaron_shoots1(bob, charlie);
+  assert(!charlie);  
+  cout << "Case 3 passed ...\n";
 }
 
 void test_Bob_shoots(void) {
