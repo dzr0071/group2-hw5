@@ -54,10 +54,6 @@ while (at_least_two_alive(aaron, bob, charlie)) {
     Bob_shoots(aaron, charlie);
   }
 
-  if (bob && at_least_two_alive(aaron, bob, charlie)) {
-    Bob_shoots(aaron, bob);
-  }
-
   if (charlie && at_least_two_alive(aaron, bob, charlie)) {
     Charlie_shoots(aaron, bob);
   }
@@ -79,10 +75,10 @@ cout << "Aaron won " << aaron_wins << "/" << NUM_DUELS << " duels or  "
   << 100.0 * aaron_wins / NUM_DUELS << "%\n";
   
 cout << "Bob won " << bob_wins << "/" << NUM_DUELS << " duels or "
-  << 100.0 * bob_wins / NUM_DUELS << "%\n\n";
+  << 100.0 * bob_wins / NUM_DUELS << "%\n";
 
 cout << "Charlie won " << charlie_wins << "/" << NUM_DUELS << " duels or "
-  << 100.0 * charlie_wins / NUM_DUELS << %\n\n";
+  << 100.0 * charlie_wins / NUM_DUELS << "%\n\n";
 
 if (strategy == 1) {
   aaron_wins1 = aaron_wins;
