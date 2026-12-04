@@ -34,15 +34,15 @@ void Aaron_shoots1(bool& B_alive, bool& C_alive) {
 void Bob_shoots(bool& A_alive, bool& C_alive) {
   if (C_alive) {
     if (show_shots) cout << "Bob is shooting at Charlie\n";
-    if (rand() / (RAND_MAX + 1.0) < BOB_ACCURACY)
+    if (rand() / (RAND_MAX + 1.0) < BOB_ACCURACY) {
       C_alive = false;
       if (show_shots) cout << "Charlie is dead.\n";
     } else {
-      cout << "Bob misses.\n";
+      if (show_shots) cout << "Bob misses.\n";
     }
   } else if (A_alive) {
     if (show_shots) cout << "Bob is shooting at Aaron\n";
-    if (rand() / (RAND_MAX + 1.0) < BOB_ACCURACY)
+    if (rand() / (RAND_MAX + 1.0) < BOB_ACCURACY) {
       A_alive = false;
       if (show_shots) cout << "Aaron is dead.\n";
     } else {
@@ -54,7 +54,7 @@ void Bob_shoots(bool& A_alive, bool& C_alive) {
 void Charlie_shoots(bool& A_alive, bool& B_alive) {
   if (B_alive) {
     if (show_shots) cout << "Charlie is shooting at Bob\n";
-    if (rand() / (RAND_MAX + 1.0) < CHARLIE_ACCURACY)
+    if (rand() / (RAND_MAX + 1.0) < CHARLIE_ACCURACY) {
       B_alive = false;
       if (show_shots) cout << "Bob is dead.\n";
     } else {
@@ -62,7 +62,7 @@ void Charlie_shoots(bool& A_alive, bool& B_alive) {
     }
   } else if (A_alive) {
     if (show_shots) cout << "Charlie is shooting at Aaron\n";
-    if (rand() / (RAND_MAX + 1.0) < CHARLIE_ACCURACY)
+    if (rand() / (RAND_MAX + 1.0) < CHARLIE_ACCURACY) {
       A_alive = false;
       if (show_shots) cout << "Aaron is dead.\n";
     } else {
