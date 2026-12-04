@@ -85,8 +85,8 @@ void Aaron_shoots2(bool& B_alive, bool& C_alive) {
 
 
 /*tests*/
-/* I will update and complete the rest of the test cases */ 
 void test_at_least_two_alive(void) {
+  cout << "Unit Testing 1: Function at_least_two_alive()\n";
 
   cout << "Case 1: Aaron alive, Bob alive, Charlie alive\n";
   assert(true == at_least_two_alive(true, true, true));
