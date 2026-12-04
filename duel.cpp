@@ -26,8 +26,22 @@ void Aaron_shoots2(bool& B_alive, bool& C_alive) {
 
 /*tests*/
 
-void test_at_least_two_alive(void);
-void test_Aaron_shoots1(void);
-void test_Bob_shoots(void);
-void test_Charlie_shoots(void);
-void test_Aaron_shoots2(void);
+void test_at_least_two_alive(void) {
+  
+}
+
+void test_Aaron_shoots1(void) {
+  
+}
+
+void test_Bob_shoots(void) {
+  
+}
+
+void test_Charlie_shoots(void){
+  
+}
+
+void test_Aaron_shoots2(void) {
+  
+}
