@@ -2,7 +2,7 @@
 #include <stdlib.h>
 #include <ctime>
 #include <iomanip>
-#inlude "duel.h"
+#include "duel.h"
 using namespace std;
 
 int main() {
@@ -55,7 +55,7 @@ while (at_least_two_alive(aaron, bob, charlie)) {
   }
 
   if (bob && at_least_two_alive(aaron, bob, charlie)) {
-    Bob_shoots(aaron, charlie);
+    Bob_shoots(aaron, bob);
   }
 
   if (charlie && at_least_two_alive(aaron, bob, charlie)) {
@@ -74,7 +74,7 @@ if (aaron) {
 }
 
 // Display each player's win count and %
-cout << fixed << setpricision(2);
+cout << fixed << setprecision(2);
 cout << "Aaron won " << aaron_wins << "/" << NUM_DUELS << " duels or  "
   << 100.0 * aaron_wins / NUM_DUELS << "%\n";
 cout << "Bob won " << bob_wins << "/" << NUM_DUELS << " duels or "
